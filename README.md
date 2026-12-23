@@ -1,5 +1,7 @@
 # MidiGen
 
+Free, open-source hobby project. No affiliation. Made with ❤️ for the love of music.
+
 **AI-powered MIDI generator** - Create music through natural language conversation.
 
 No musical knowledge required! Just describe what you want, and MidiGen creates MIDI files you can use in any DAW.
